@@ -1,0 +1,35 @@
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+*/build/
+*/*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local environment & IDE files
+local.properties
+.idea/
+*.iml
+.vscode/
+*.hprof
+
+# Built installers, packages & release artifacts (published via GitHub Releases)
+dist/
+*.apk
+*.aab
+*.ap_
+*.exe
+*.msi
+*.zip
+
+# Local GGUF models & signing keystores
+*.gguf
+*.bin
+*.jks
+*.keystore
+*.p12
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
